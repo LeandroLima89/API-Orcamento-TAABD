@@ -1,0 +1,15 @@
+services:
+  db:
+    container_name: mysql_local_orcamento
+    image: mysql:5.7
+    volumes:
+      - ./db:/var/lib/mysql
+    environment:
+      MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+      MYSQL_ROOT_PASSWORD: "test"
+      MYSQL_DATABASE: "orcamento"
+      MYSQL_USER: "admin"
+      MYSQL_PASSWORD: "test"
+      MYSQL_ROOT_HOST: "%"
+    ports:
+      - "1000:3306"
