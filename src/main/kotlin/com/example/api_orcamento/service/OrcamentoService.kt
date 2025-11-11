@@ -7,7 +7,7 @@ import org.springframework.stereotype.Service
 interface OrcamentoService {
     fun getAll(): List<Cliente>
     fun getById(id: Long): Cliente
-    fun create(product: Cliente): Cliente
-    fun update(product: Cliente): String
+    fun create(cliente: Cliente): Cliente
+    fun update(cliente: Cliente): String
     fun delete(id: Long): String
 }
