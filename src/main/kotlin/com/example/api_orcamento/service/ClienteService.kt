@@ -4,7 +4,7 @@ import com.example.api_orcamento.model.Cliente
 import org.springframework.stereotype.Service
 
 @Service
-interface OrcamentoService {
+interface ClienteService {
     fun getAll(): List<Cliente>
     fun getById(id: Long): Cliente
     fun create(cliente: Cliente): Cliente
