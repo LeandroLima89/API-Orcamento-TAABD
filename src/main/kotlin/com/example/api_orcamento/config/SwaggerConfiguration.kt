@@ -13,6 +13,7 @@ class SwaggerConfiguration {
     @Bean
     fun customOpenAPI(): OpenAPI {
         return OpenAPI()
+            // Configura as informações da API que aparecerão na documentação
             .info(
                 Info()
                     .title("BD Orcamento")
@@ -25,6 +26,7 @@ class SwaggerConfiguration {
                             email = "teste@email.com"
                         }
                     )
+                    // Configura as informações de licença da API
                     .license(
                         License().apply {
                             name = "Apache 2.0"

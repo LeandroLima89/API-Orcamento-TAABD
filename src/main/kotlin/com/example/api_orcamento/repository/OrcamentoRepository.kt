@@ -6,3 +6,6 @@ import org.springframework.stereotype.Repository
 
 @Repository
 interface OrcamentoRepository : JpaRepository<OrcamentoDentario, Long>
+
+// Interface que herda de JpaRepository para a entidade OrcamentoDentario
+// Fornece automaticamente os métodos CRUD (Create, Read, Update, Delete)

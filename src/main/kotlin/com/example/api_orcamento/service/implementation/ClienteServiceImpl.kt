@@ -6,8 +6,15 @@ import com.example.api_orcamento.repository.ClienteRepository
 import com.example.api_orcamento.service.ClienteService
 import org.springframework.stereotype.Service
 
+// Classe que implementa a interface ClienteService
+// Recebe o ClienteRepository via injeção de dependência no construtor
+// ClienteService indica que esta classe implementa todos os métodos da interface
+// existsById retorna true ou false
+
 @Service
 class ClienteServiceImpl(private val clienteRepository: ClienteRepository) : ClienteService {
+
+    // Implementação dos métodos
 
     override fun getAll(): List<Cliente> = clienteRepository.findAll()
 

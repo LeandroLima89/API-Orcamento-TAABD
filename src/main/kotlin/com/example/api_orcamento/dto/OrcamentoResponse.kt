@@ -4,6 +4,8 @@ import com.example.api_orcamento.model.StatusOrcamento
 import java.math.BigDecimal
 import java.time.LocalDate
 
+// data class para representar o orçamento na resposta da API
+// Contém todos os dados necessários para exibir um orçamento ao cliente da API
 data class OrcamentoResponse(
     val id: Long,
     val clienteId: Long,

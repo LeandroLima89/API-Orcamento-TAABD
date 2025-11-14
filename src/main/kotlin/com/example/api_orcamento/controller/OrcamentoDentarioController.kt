@@ -8,13 +8,20 @@ import org.springframework.http.HttpStatus
 import org.springframework.http.ResponseEntity
 import org.springframework.web.bind.annotation.*
 
+// @RestController indica que esta classe é um controlador REST
 @RestController
+
+// Define o prefixo base para todas as rotas: /api/orcamentodentario
 @RequestMapping("/api/orcamentodentario")
+
+// Declaração da classe com injeção de dependência do serviço
 class OrcamentoDentarioController(
     private val service: OrcamentoDentarioService
 ) {
 
     @PostMapping
+
+    //adiciona documentação específica para os endpoints no Swagger
     fun create(@RequestBody request: CriarOrcamentoRequest): ResponseEntity<OrcamentoResponse> {
         val orcamento = service.create(request)
         return ResponseEntity.status(HttpStatus.CREATED).body(orcamento)

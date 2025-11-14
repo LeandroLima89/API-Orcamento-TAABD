@@ -9,6 +9,9 @@ import com.example.api_orcamento.service.OrcamentoDentarioService
 import org.springframework.stereotype.Service
 import org.springframework.transaction.annotation.Transactional
 
+
+// Classe que implementa a interface OrcamentoDentarioService
+
 @Service
 class OrcamentoDentarioServiceImpl(
     private val orcamentoRepository: OrcamentoRepository,
@@ -61,6 +64,7 @@ class OrcamentoDentarioServiceImpl(
         return "Orçamento deletado com sucesso"
     }
 
+    // Método privado auxiliar para converter entidade em DTO
     private fun toResponse(orcamento: OrcamentoDentario): OrcamentoResponse {
         return OrcamentoResponse(
             id = orcamento.id,
